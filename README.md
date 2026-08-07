@@ -28,7 +28,7 @@ The answer is here. It's always here. Everything ends up here eventually, like h
 | `reference/` | Architecture diagrams, network maps, and drawings that looked genius on a whiteboard and insane in markdown |
 | `journal/` | Work journal entries, project retrospectives, and documentation of my slow descent |
 | `templates/` | Reusable templates for things I do often enough to justify the 20 minutes of automation |
-| `bookmarks/` | Links, resources, articles — the browser bookmarks bar was full in 2024 and I refuse to delete anything |
+| `bookmarks/` | Links, resources, articles, the browser bookmarks bar was full in 2024 and I refuse to delete anything |
 
 ## How I Use This
 
@@ -57,7 +57,7 @@ Is it a White Monster receipt? → That's between me and my cardiologist.
 
 - **Ctrl+F** like a normal person
 - **`grep -r`** like a man who has lost control
-- **Ask me** — I probably remember approximately where it is, plus or minus 3 directories and one existential crisis
+- **Ask me**: I probably remember approximately where it is, plus or minus 3 directories and one existential crisis
 
 ---
 
@@ -73,4 +73,4 @@ If you're reading this because I got hit by a bus: the Kubernetes credentials ar
 
 *Last actually read: Statistically never. But it's here. And that's what matters.*
 
-*P.S. — If this archive saves your deploy at 3 AM, you owe me a White Monster. The big one. You know the one.*
+*P.S. If this archive saves your deploy at 3 AM, you owe me a White Monster. The big one. You know the one.*
